@@ -598,7 +598,7 @@ TO in STRING and return the modified string"
   ;; (start-process "codespace-open" "*codespace-open*" "bash" "--login" "-c" (concat"source ~/.profile && code -a " default-directory))
   ;; (start-process "codespace-open" "*codespace-open*" "bash" "--login" "-c" (concat" source ~/.profile && type -P code && set -x && /usr/local/bin/code -a "default-directory"."))
   ;; TODO: this finds the first code binary in glob expansion as workaround
-  (start-process "codespace-open" "*codespace-open*" "bash" "--login" "-c" (concat" source ~/.profile && type -P code && set -x && set -- /vscode/bin/linux-x64/*4622/bin/remote-cli/code && $1 -a "default-directory"."))
+  (start-process "codespace-open" "*codespace-open*" "bash" "--login" "-c" (concat" source ~/.profile && type -P code && set -x && set -- /vscode/bin/linux-x64/*/bin/remote-cli/code && $1 -a "default-directory"."))
   )
 
 (run-at-time 30 nil (lambda ()
